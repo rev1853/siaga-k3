@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102332">
+  <title>Siaga K3 · Simulator Operasional</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="sim-bar">
+    <div class="sim-inner">
+      <a class="sim-brand" href="#desktop" aria-label="Siaga K3, Command Center">
+        <span class="brand-icon icon" aria-hidden="true">health_and_safety</span>
+        <span><strong>Siaga K3</strong><small>Simulator operasional</small></span>
+      </a>
+      <nav class="mode-switch" aria-label="Mode simulator">
+        <a href="#desktop" data-mode="desktop"><span class="icon" aria-hidden="true">desktop_windows</span> Desktop</a>
+        <a href="#mobile" data-mode="mobile"><span class="icon" aria-hidden="true">smartphone</span> <span>Mobile</span></a>
+        <a href="#wearable" data-mode="wearable"><span class="icon" aria-hidden="true">watch</span> Wearable</a>
+      </nav>
+      <div class="sim-actions">
+        <button type="button" id="connection" data-action="connection" class="connection" aria-label="Mode offline" aria-pressed="false"><span class="dot"></span><span>Online</span></button>
+        <button type="button" data-action="reset" class="reset" aria-label="Atur ulang simulasi" title="Atur ulang simulasi"><span class="icon" aria-hidden="true">restart_alt</span></button>
+      </div>
+    </div>
+  </header>
+  <div id="app"></div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
